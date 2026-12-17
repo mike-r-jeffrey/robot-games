@@ -1,0 +1,5 @@
+mac_time_s,robot_ip,robot_id,robot_t_ms,event
+0.203,192.168.8.206,2,0,START
+0.208,192.168.8.207,1,0,START
+60.233,192.168.8.206,2,60036,END max run time reached
+60.237,192.168.8.207,1,60035,END max run time reached

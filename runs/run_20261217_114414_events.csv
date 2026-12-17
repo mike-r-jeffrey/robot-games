@@ -1,0 +1,11 @@
+mac_time_s,robot_ip,robot_id,robot_t_ms,event
+0.0,mac,,,RUN_START unix_time_s=1797507854.852
+0.0,mac,,,REQUESTED default
+0.208,192.168.8.207,1,0,START
+0.209,192.168.8.207,1,1,SETTINGS v00=100 v01=100 v10=0 v11=-100 d=1 loop=50 lowpower=0
+0.218,192.168.8.206,2,0,START
+0.222,192.168.8.206,2,1,SETTINGS v00=100 v01=100 v10=0 v11=-100 d=1 loop=50 lowpower=0
+60.219,192.168.8.207,1,60011,END max run time reached
+60.226,192.168.8.206,2,60011,END max run time reached
+63.253,192.168.8.207,1,63041,HOME x=4.1 mm
+63.603,192.168.8.206,2,63382,HOME x=4.4 mm
